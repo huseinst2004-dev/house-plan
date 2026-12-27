@@ -18,10 +18,12 @@
 
 ## كتطبيق على الهاتف
 1. **PWA**: ارفع المستودع إلى GitHub وفعّل Pages (Settings → Pages → Source: GitHub Actions)، ثم افتح الرابط من الهاتف واختر «إضافة إلى الشاشة الرئيسية».
-2. **APK أندرويد (Capacitor)**: `npm install` ثم `npm run cap:add` ثم `npm run cap:sync` ثم `npm run cap:open` (يتطلب Android Studio).
+2. **APK أندرويد (Capacitor)**: `npm install` ثم `npm run cap:add` ثم `npm run cap:sync` ثم `npm run cap:open` (يتطلب Android Studio). لبناء الملف مباشرة: JDK 17–21 (وليس 25) ثم `cd android && ./gradlew assembleDebug` والناتج `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+يمكن تنزيل APK جاهز (تجريبي) من صفحة Releases.
 
 ## الاختبار
-جُرّب التطبيق على محاكي BlueStacks (أندرويد، متصفح Chrome): الرسم باللمس، الغرف، الأبواب والشبابيك، الأثاث، وتعدد الطوابق.
+جُرّب التطبيق كـPWA وكـAPK على محاكي BlueStacks (أندرويد، متصفح Chrome): الرسم باللمس، الغرف، الأبواب والشبابيك، الأثاث، وتعدد الطوابق.
 
 ## الرخصة
 MIT

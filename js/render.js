@@ -67,6 +67,12 @@ function render(c, W, H, v, ui) {
   lines(major, 'rgba(120,130,140,.28)', 1);
   lines(major * 5, 'rgba(90,100,110,.34)', 1.3);
 
+  // دليل: جدران الطابق السابق باهتة أسفل الطابق الحالي
+  if (ui && S.cur > 0) {
+    c.save(); c.lineCap = 'square'; c.strokeStyle = 'rgba(120,135,150,.35)'; c.lineWidth = Math.max(3, T * s);
+    c.beginPath(); S.floors[S.cur - 1].walls.forEach(w => { c.moveTo(X(w.x1), Y(w.y1)); c.lineTo(X(w.x2), Y(w.y2)); }); c.stroke(); c.restore();
+  }
+
   // الجدران
   c.lineCap = 'square'; c.lineJoin = 'miter'; c.strokeStyle = INK; c.lineWidth = Math.max(3, T * s);
   c.beginPath(); S.walls.forEach(w => { c.moveTo(X(w.x1), Y(w.y1)); c.lineTo(X(w.x2), Y(w.y2)); }); c.stroke();

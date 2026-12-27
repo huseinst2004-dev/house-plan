@@ -1,0 +1,7 @@
+#palette{position:absolute;bottom:128px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:#fff;
+  border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);max-width:96vw;overflow-x:auto}
+#palette[hidden]{display:none}
+#palette button{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:62px;padding:4px;border:1px solid transparent;background:none;border-radius:10px;font-size:11px;white-space:nowrap}
+#palette button:hover{background:#f1efe8}
+#palette button.on{background:var(--accent2);border-color:var(--accent);color:var(--accent);font-weight:700}
+#palette small{color:#8a97a0;font-size:10px}

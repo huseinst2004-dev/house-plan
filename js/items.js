@@ -15,7 +15,11 @@ const ITEMS = {
   table: { n: 'طاولة طعام', w: 1.6, h: .9, d(c) { rr(c, -.8, -.45, 1.6, .9, .04); FS(c); rr(c, -.72, -.37, 1.44, .74, .03); c.stroke(); } },
   chair: { n: 'كرسي', w: .45, h: .45, d(c) { rr(c, -.2, -.14, .4, .36, .05); FS(c); rr(c, -.22, -.22, .44, .08, .03); c.fillStyle = '#c9c2b0'; FS(c); } },
   bed:   { n: 'سرير', w: 1.6, h: 2, d(c) { rr(c, -.8, -1, 1.6, 2, .04); FS(c); rr(c, -.7, -.9, .6, .35, .06); FS(c); rr(c, .1, -.9, .6, .35, .06); FS(c); c.beginPath(); c.moveTo(-.8, -.3); c.lineTo(.8, -.3); c.stroke(); } },
-  sofa:  { n: 'كنبة', w: 1.9, h: .85, d(c) { rr(c, -.95, -.425, 1.9, .85, .08); FS(c); rr(c, -.95, -.425, 1.9, .22, .06); c.fillStyle = '#e4dfd2'; FS(c); rr(c, -.95, -.425, .2, .85, .06); FS(c); rr(c, .75, -.425, .2, .85, .06); FS(c); } }
+  sofa:  { n: 'كنبة', w: 1.9, h: .85, d(c) { rr(c, -.95, -.425, 1.9, .85, .08); FS(c); rr(c, -.95, -.425, 1.9, .22, .06); c.fillStyle = '#e4dfd2'; FS(c); rr(c, -.95, -.425, .2, .85, .06); FS(c); rr(c, .75, -.425, .2, .85, .06); FS(c); } },
+  stairs:{ n: 'درج', w: 1, h: 2.8, d(c) {                       // درج مستقيم: السهم يشير لاتجاه الصعود
+    rr(c, -.5, -1.4, 1, 2.8, .02); FS(c);
+    c.beginPath(); for (let y = -1.4 + .28; y < 1.4 - .01; y += .28) { c.moveTo(-.5, y); c.lineTo(.5, y); } c.stroke();
+    c.beginPath(); c.moveTo(0, 1.15); c.lineTo(0, -1.1); c.moveTo(-.09, -.95); c.lineTo(0, -1.1); c.lineTo(.09, -.95); c.stroke(); } }
 };
 let furnType = 'chair';
 const fq = v => snapOn ? Math.round(v * 20) / 20 : v;

@@ -1,6 +1,6 @@
 'use strict';
 // عامل خدمة بسيط: يخزّن ملفات التطبيق ليعمل 100% بدون إنترنت
-const CACHE = 'houseplan-v2';
+const CACHE = 'houseplan-v3';
 const FILES = [
   "./",
   "index.html",

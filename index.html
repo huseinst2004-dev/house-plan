@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>مخطط المنزل</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/topbar.css">
+<link rel="stylesheet" href="css/stage.css">
+<link rel="stylesheet" href="css/tools.css">
+<link rel="stylesheet" href="css/dialog.css">
+<link rel="stylesheet" href="css/palette.css">
+</head>
+<body>
+
+<div id="top">
+  <span class="brand">مخطط المنزل</span>
+  <span class="chip" id="area">المساحة ≈ 0 م²</span>
+  <button class="sm on" id="bSnap" title="مغناطيس: جدران مستقيمة وزوايا 90°">مغناطيس</button>
+  <button class="sm" id="bHalf" title="إظهار خطوط كل نصف متر">خطوط 0.5م</button>
+  <span class="sp"></span>
+  <button class="sm" id="bPng">صورة PNG</button>
+  <button class="sm" id="bSave">حفظ</button>
+  <button class="sm" id="bLoad">فتح</button>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+</div>
+
+<div id="stage">
+  <canvas id="cv"></canvas>
+  <div id="scaleNote">المربع الكبير = 1 متر</div>
+  <div id="zoom">
+    <button id="zIn" title="تكبير">+</button>
+    <button id="zOut" title="تصغير">−</button>
+    <button id="zFit" title="عرض الكل" style="font-size:13px">⤢</button>
+  </div>
+  <div id="hint"></div>
+  <div id="palette" hidden></div>
+  <div id="tools">
+    <button class="tool on" data-tool="wall"><svg viewBox="0 0 24 24"><path d="M4 20L20 4"/><circle cx="4" cy="20" r="1.6"/><circle cx="20" cy="4" r="1.6"/></svg>جدار</button>
+    <button class="tool" data-tool="door"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V6M6 6a14 14 0 0 1 14 14"/></svg>باب</button>
+    <button class="tool" data-tool="window"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1"/><path d="M12 8v8"/></svg>شباك</button>
+    <button class="tool" data-tool="room"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1" stroke-dasharray="3 2"/><path d="M12 9v6M9 12h6"/></svg>غرفة</button>
+    <button class="tool" data-tool="furn"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="6" rx="1"/><path d="M7 11V5h10v6M8 17v3M16 17v3"/></svg>أثاث</button>
+    <button class="tool" data-tool="erase"><svg viewBox="0 0 24 24"><path d="M7 18l-3-3 9-9 6 6-6 6zM13 18h7"/></svg>ممحاة</button>
+    <span class="vr"></span>
+    <button class="tool" id="bUndo"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg>تراجع</button>
+    <button class="tool danger" id="bClear"><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg>مسح الكل</button>
+  </div>
+</div>
+
+<div id="dlg" hidden>
+  <div class="box">
+    <h3 id="dt"></h3>
+    <div id="chips"></div>
+    <input id="di" autocomplete="off">
+    <div class="row"><button id="dok">حسناً</button><button id="dcancel">إلغاء</button></div>
+  </div>
+</div>
+<div id="toast"></div>
+
+
+<script src="js/state.js"></script>
+<script src="js/items.js"></script>
+<script src="js/history.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/openings.js"></script>
+<script src="js/edit.js"></script>
+<script src="js/dialog.js"></script>
+<script src="js/render.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/palette.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

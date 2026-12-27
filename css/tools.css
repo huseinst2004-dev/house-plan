@@ -1,5 +1,5 @@
 /* صندوق الأدوات */
-#tools{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;
+#tools{position:absolute;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;
   background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.12);max-width:98vw}
 .tool{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:56px;padding:6px 6px 4px;border:0;background:none;border-radius:12px;font-size:12px}
 .tool svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}

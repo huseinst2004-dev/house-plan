@@ -1,0 +1,6 @@
+:root{--bg:#f4f1ea;--ink:#33414b;--accent:#2f7d6d;--accent2:#e3f0ec;--line:#d9d3c5;--danger:#c0504d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:14px;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;cursor:pointer}
+

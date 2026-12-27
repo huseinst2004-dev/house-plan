@@ -1,0 +1,9 @@
+/* شريط الطوابق */
+#floors{position:absolute;top:8px;right:10px;display:flex;gap:4px;max-width:calc(100vw - 150px);overflow-x:auto;padding:4px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.08);white-space:nowrap}
+.fl{border:0;background:none;border-radius:8px;padding:5px 12px;font-size:13px}
+.fl:hover{background:#f1efe8}
+.fl.on{background:var(--accent);color:#fff;font-weight:700}
+.fl.add{color:var(--accent);font-weight:700}
+.fl.del{padding:5px 8px;opacity:.7}
+#scaleNote{top:56px}

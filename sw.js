@@ -1,6 +1,6 @@
 'use strict';
 // عامل خدمة بسيط: يخزّن ملفات التطبيق ليعمل 100% بدون إنترنت
-const CACHE = 'houseplan-v1';
+const CACHE = 'houseplan-v2';
 const FILES = [
   "./",
   "index.html",
@@ -11,6 +11,7 @@ const FILES = [
   "css/tools.css",
   "css/dialog.css",
   "css/palette.css",
+    "css/floors.css",
   "js/state.js",
   "js/items.js",
   "js/history.js",
@@ -23,6 +24,7 @@ const FILES = [
   "js/ui.js",
   "js/palette.js",
   "js/pwa.js",
+    "js/floors.js",
   "js/main.js",
   "icons/icon-192.png",
   "icons/icon-512.png",

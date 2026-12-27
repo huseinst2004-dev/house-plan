@@ -25,7 +25,7 @@ $('#bPng').onclick = () => {                                   // تصدير ص�
   x.fillStyle = '#33414b'; x.font = 'bold 18px "Segoe UI",Tahoma,Arial'; x.textAlign = 'right'; x.textBaseline = 'middle';
   x.fillText('المساحة الإجمالية ≈ ' + fmt(S.rooms.reduce((t, r) => t + r.w * r.h, 0)) + ' م²', W - 16, H - 20);
   x.textAlign = 'left'; x.font = '13px "Segoe UI",Tahoma,Arial'; x.fillStyle = '#7b8a94'; x.fillText('المربع الكبير = 1 م', 16, H - 20);
-  c.toBlob(bl => download(bl, 'مخطط-المنزل.png'));
+  c.toBlob(bl => download(bl, 'مخطط-' + S.floors[S.cur].name + '.png'));
 };
 $('#bSave').onclick = () => download(new Blob([JSON.stringify(S)], { type: 'application/json' }), 'مشروع-المنزل.json');
 $('#bLoad').onclick = () => $('#file').click();

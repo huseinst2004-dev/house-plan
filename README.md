@@ -20,6 +20,9 @@
 1. **PWA**: ارفع المستودع إلى GitHub وفعّل Pages (Settings → Pages → Source: GitHub Actions)، ثم افتح الرابط من الهاتف واختر «إضافة إلى الشاشة الرئيسية».
 2. **APK أندرويد (Capacitor)**: `npm install` ثم `npm run cap:add` ثم `npm run cap:sync` ثم `npm run cap:open` (يتطلب Android Studio).
 
+## الاختبار
+جُرّب التطبيق على محاكي BlueStacks (أندرويد، متصفح Chrome): الرسم باللمس، الغرف، الأبواب والشبابيك، الأثاث، وتعدد الطوابق.
+
 ## الرخصة
 MIT
 

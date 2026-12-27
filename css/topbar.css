@@ -1,0 +1,10 @@
+/* الشريط العلوي */
+#top{position:fixed;top:0;left:0;right:0;height:46px;display:flex;align-items:center;gap:8px;padding:0 10px;
+  background:#fff;border-bottom:1px solid var(--line);z-index:5;overflow-x:auto;white-space:nowrap}
+#top .brand{font-weight:700;color:var(--accent)}
+#top .sp{flex:1}
+.chip{background:var(--accent2);color:var(--accent);padding:5px 12px;border-radius:99px;font-weight:700}
+.sm{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px}
+.sm:hover{background:#f6f4ee}
+.sm.on{background:var(--accent);border-color:var(--accent);color:#fff}
+

@@ -8,6 +8,11 @@
 - طوابق متعددة: الأرضي، الأول، ... مع إظهار الطابق السابق كدليل
 - تصدير PNG، حفظ/فتح مشروع JSON، حفظ تلقائي
 
+## لقطات الشاشة (من BlueStacks / أندرويد)
+| الطابق الأرضي | قائمة الأثاث | الطابق الأول |
+|---|---|---|
+| ![ground](docs/screenshots/01-ground-floor.png) | ![palette](docs/screenshots/02-furniture-palette.png) | ![first](docs/screenshots/03-first-floor.png) |
+
 ## التشغيل
 افتح `index.html` مباشرة، أو شغّل خادماً محلياً: `npx serve .`
 

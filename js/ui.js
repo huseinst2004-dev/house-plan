@@ -4,7 +4,7 @@ document.querySelectorAll('.tool[data-tool]').forEach(b => b.onclick = () => set
 $('#bUndo').onclick = undo;
 $('#bClear').onclick = async () => {
   if (!S.walls.length && !S.rooms.length) return;
-  if (await ask({ title: 'مسح كل المخطط؟', confirm: true })) { push(); S = { walls: [], openings: [], rooms: [], items: [], nid: 1 }; changed(); fit(); }
+  if (await ask({ title: 'مسح هذا الطابق؟', confirm: true })) { push(); S.floors[S.cur] = { name: S.floors[S.cur].name, walls: [], openings: [], rooms: [], items: [] }; changed(); fit(); }
 };
 $('#bSnap').onclick = e => { snapOn = !snapOn; e.currentTarget.classList.toggle('on', snapOn); toast(snapOn ? 'المغناطيس مفعّل' : 'المغناطيس متوقف'); };
 $('#bHalf').onclick = e => { halfGrid = !halfGrid; e.currentTarget.classList.toggle('on', halfGrid); dirty(); };
@@ -36,7 +36,7 @@ $('#file').onchange = e => {
     try {
       const d = JSON.parse(rd.result);
       if (!Array.isArray(d.walls) || !Array.isArray(d.rooms) || !Array.isArray(d.openings)) throw 0;
-      push(); S = { walls: d.walls, openings: d.openings, rooms: d.rooms, items: d.items || [], nid: d.nid || 1000 }; changed(); fit();
+      push(); S = mkState({ ...d, nid: d.nid || 1000 }); changed(); fit();
     } catch (x) { toast('ملف غير صالح'); }
   };
   rd.readAsText(f); e.target.value = '';

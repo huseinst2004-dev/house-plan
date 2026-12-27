@@ -3,7 +3,7 @@
 function push() { undoStack.push(JSON.stringify(S)); if (undoStack.length > 100) undoStack.shift(); }
 function undo() {
   if (!undoStack.length) return toast('لا يوجد ما يُتراجع عنه');
-  S = JSON.parse(undoStack.pop()); changed(true);
+  S = mkState(JSON.parse(undoStack.pop())); changed(true);
 }
 function changed(noSave) {
   const a = S.rooms.reduce((t, r) => t + r.w * r.h, 0);

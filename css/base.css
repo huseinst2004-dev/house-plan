@@ -4,3 +4,4 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
   font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:14px;user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;cursor:pointer}
 
+body{overscroll-behavior:none}
